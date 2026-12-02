@@ -36,7 +36,7 @@ Open `index.html` in any modern browser. No build step or internet connection is
 
 ## Git repository
 
-> Add your shared repository link here:
+> Add your shared repository link here: https://github.com/kcsushant2063-sys/Client-SIde-Project-By-Sushant-and-Khimraj
 
 ## References
 
