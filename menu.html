@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse the Yomari menu: coffee, tea, bakery and food. Filter, search, save favourites and order ahead.">
+  <meta name="theme-color" content="#003893">
+  <title>Menu | Yomari</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="promo" id="promo"><div class="container"><span>☕ Free biscotti with every order over £10 · Order ahead for pickup</span><button type="button" id="promo-close" aria-label="Dismiss announcement">×</button></div></div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><img src="img/logo.svg" alt="" width="40" height="40"><span class="logo-text">Yomari</span> <img class="flag" src="img/nepal-flag.svg" alt="Nepal flag" width="28" height="34"></a>
+      <nav class="nav" id="site-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html" aria-current="page">Menu</a></li>
+          <li><a href="booking.html">Book a Table</a></li>
+          <li><a href="about.html">About &amp; Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-pressed="false">🌙<span class="theme-label"> Dark</span></button>
+        <button class="icon-btn cart-btn" id="cart-btn" type="button" aria-label="Open order, 0 items" aria-haspopup="dialog">🛍️<span class="cart-label"> Order</span><span class="cart-count" id="cart-count">0</span></button>
+      </div>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <div class="page-banner" style="--banner-img:url(img/hero.jpg)"><div class="container"><p class="crumbs"><a href="index.html">Home</a> / Menu</p><h1>Our Menu</h1><p>Made fresh daily. Tap any item for sizes and milk options, then order ahead for pickup.</p></div></div>
+
+  <section class="band" aria-labelledby="pashupati-title" style="padding:3rem 0">
+    <div class="container" style="display:grid;grid-template-columns:1.1fr 1fr;gap:2.5rem;align-items:center">
+      <div>
+        <span class="eyebrow">Inspired by Nepal</span>
+        <h2 class="section-title" id="pashupati-title">Pashupatinath Temple</h2>
+        <p style="opacity:.9;max-width:48ch">One of the most sacred Hindu temples in the world, on the banks of the Bagmati River in Kathmandu. Its spirit of devotion and community inspires the warmth we bring to every cup and plate at Yomari.</p>
+        <p style="opacity:.8;font-size:.9rem;margin-top:1rem">Photo: Pashupatinath Temple, Kathmandu (Wikimedia Commons, CC BY-SA 4.0)</p>
+      </div>
+      <figure style="margin:0">
+        <img src="img/pashupatinath.jpg" alt="Pashupatinath Temple complex in Kathmandu, Nepal with golden roofs and white stupas" loading="lazy" style="width:100%;border-radius:20px;box-shadow:var(--shadow)">
+      </figure>
+    </div>
+  </section>
+
+  <main id="main">
+    <section aria-labelledby="menu-heading" style="padding-top:2.5rem">
+      <div class="container menu-layout">
+        <aside class="side" aria-label="Menu filters">
+          <h2 id="menu-heading">Categories</h2>
+          <div class="filters" id="filters" role="group" aria-label="Filter menu by category"></div>
+          <h2>Dietary</h2>
+          <div class="chips" id="diet" role="group" aria-label="Dietary filters">
+            <button type="button" class="chip" data-diet="vegan" aria-pressed="false">🌱 Vegan</button>
+            <button type="button" class="chip" data-diet="vegetarian" aria-pressed="false">🥛 Vegetarian</button>
+            <button type="button" class="chip" data-diet="gluten-free" aria-pressed="false">🌾 Gluten-free</button>
+          </div>
+        </aside>
+        <div>
+          <div class="toolbar">
+            <div class="field"><label for="menu-search">Search the menu</label><input type="search" id="menu-search" placeholder="e.g. chai, vegan, toast"></div>
+            <div class="field sm"><label for="menu-sort">Sort by</label>
+              <select id="menu-sort"><option value="popular">Most popular</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="name">Name A–Z</option></select>
+            </div>
+          </div>
+          <p class="fav-summary"><span id="result-count">&nbsp;</span> · <span id="fav-count"></span></p>
+          <p class="visually-hidden" id="results-status" role="status" aria-live="polite"></p>
+          <div class="grid" id="menu-grid"></div>
+          <noscript><p>Please enable JavaScript to view the interactive menu.</p></noscript>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="overlay" id="modal-overlay"></div>
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="m-name" aria-hidden="true">
+    <button class="icon-btn modal-close" id="m-close" type="button" aria-label="Close details">✕</button>
+    <img id="m-img" src="" alt="">
+    <div class="modal-body">
+      <div class="tags" id="m-tags"></div>
+      <h2 id="m-name" style="margin-bottom:.3rem"></h2>
+      <p id="m-desc" style="color:var(--muted)"></p>
+      <div class="nutri"><span id="m-cal"></span><span>Made fresh today</span></div>
+      <fieldset class="opt-group" id="m-sizes"><legend>Size</legend><div class="seg">
+        <label><input type="radio" name="size" value="Small" checked><span>Small</span></label>
+        <label><input type="radio" name="size" value="Medium"><span>Medium +£0.40</span></label>
+        <label><input type="radio" name="size" value="Large"><span>Large +£0.80</span></label></div></fieldset>
+      <fieldset class="opt-group" id="m-milks"><legend>Milk</legend><div class="seg">
+        <label><input type="radio" name="milk" value="Dairy" checked><span>Dairy</span></label>
+        <label><input type="radio" name="milk" value="Oat"><span>Oat +£0.50</span></label>
+        <label><input type="radio" name="milk" value="Almond"><span>Almond +£0.50</span></label></div></fieldset>
+      <div class="modal-foot">
+        <div class="qty" role="group" aria-label="Quantity"><button type="button" id="m-dec" aria-label="Decrease quantity">−</button><output id="m-qty" aria-live="polite">1</output><button type="button" id="m-inc" aria-label="Increase quantity">+</button></div>
+        <button type="button" class="btn btn-outline btn-small" id="m-fav" aria-pressed="false">♡ Save</button>
+      </div>
+      <div class="modal-foot"><button class="btn btn-accent" id="m-add" type="button" style="flex:1">Add to order · <span id="m-total"></span></button></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="index.html" style="color:inherit"><img src="img/logo.svg" alt="" width="40" height="40"><span class="logo-text">Yomari</span> <img class="flag" src="img/nepal-flag.svg" alt="Nepal flag" width="24" height="30"></a>
+          <p style="margin-top:1rem;max-width:34ch">Specialty coffee, Himalayan-inspired chai and fresh bakes in the heart of London.</p>
+          <div class="socials" aria-label="Social media (demo links)"><a href="#" aria-label="Instagram">IG</a><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="TikTok">TT</a></div>
+        </div>
+        <div><h2>Explore</h2><ul><li><a href="menu.html">Menu</a></li><li><a href="booking.html">Book a table</a></li><li><a href="about.html">Our story</a></li><li><a href="about.html#faq">FAQs</a></li></ul></div>
+        <div><h2>Menu</h2><ul><li><a href="menu.html#coffee">Coffee</a></li><li><a href="menu.html#tea">Tea &amp; Chocolate</a></li><li><a href="menu.html#bakery">Bakery</a></li><li><a href="menu.html#food">Food</a></li></ul></div>
+        <div><h2>Visit</h2><address style="font-style:normal"><p>14 St Katharine's Way<br>London E1W 1UN</p><p><a href="tel:+442890000000">020 7946 0000</a><br><a href="mailto:hello@yomari.example">hello@yomari.example</a></p></address></div>
+      </div>
+      <p class="legal">&copy; <span id="year">2026</span> Yomari. A fictional business created for a university coursework project. Illustrations are original artwork.</p>
+    </div>
+  </footer>
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/menu.js"></script>
+</body>
+</html>
