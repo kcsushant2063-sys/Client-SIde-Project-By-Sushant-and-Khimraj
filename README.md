@@ -36,7 +36,7 @@ Open `index.html` in any modern browser. No build step or internet connection is
 
 ## Git repository
 
-> Add your shared repository link here: https://github.com/your-group/your-repo
+> Add your shared repository link here:
 
 ## References
 
