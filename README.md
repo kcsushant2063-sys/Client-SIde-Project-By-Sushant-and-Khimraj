@@ -34,14 +34,6 @@ Skip link, visible focus styles, ARIA live regions, `aria-pressed` / `aria-expan
 
 Open `index.html` in any modern browser. No build step or internet connection is required for the core site.
 
-## Individual roles
-
-> Fill in before submitting.
-- Member 1 – (e.g. HTML structure, home & about pages)
-- Member 2 – (e.g. CSS, responsive design, animations)
-- Member 3 – (e.g. booking form and validation)
-- Member 4 – (e.g. menu page, storage, testing)
-
 ## Git repository
 
 > Add your shared repository link here: https://github.com/your-group/your-repo
