@@ -42,10 +42,6 @@ Open `index.html` in any modern browser. No build step or internet connection is
 - Member 3 – (e.g. booking form and validation)
 - Member 4 – (e.g. menu page, storage, testing)
 
-## Git repository
-
-> Add your shared repository link here: https://github.com/your-group/your-repo
-
 ## References
 
 - jQuery 3 – https://jquery.com (MIT licence)
