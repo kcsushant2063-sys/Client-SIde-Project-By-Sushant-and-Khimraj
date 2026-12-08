@@ -1,45 +1,48 @@
-# Yomari – Client-Side Development Coursework
+Yomari Café – Website
 
-A multi-page, accessible website for a fictional Nepali café in London, with a validated booking form and order cart.
+Module: COM109 Client Side Development – Coursework Two
+Group: Group D
 
-## About Yomari
+Project theme
 
-Yomari is a neighbourhood café inspired by the food and hospitality of Nepal. The name comes from the traditional Newari sweet dumpling that is shared during festivals. The café brings together specialty coffee, Himalayan-style chai, and everyday Nepali dishes such as momo, dal bhat tarkari, sel roti and sekuwa.
+Yomari is a fictional neighbourhood café in London serving coffee, tea, bakes and Nepali favourites (momo, dal bhat, sel roti and more). The website showcases the café and lets customers browse the menu, order ahead for pickup and book a table. Its colours (crimson and blue) are taken from the Nepali flag.
 
-The project is set in London (E1W 1UN) and aims to feel warm, welcoming and rooted in Nepali culture while remaining practical for a modern café website.
+Shared Git repository
 
-## Pages
+GitHub: https://github.com/kcsushant2063-sys/Client-SIde-Project-By-Sushant-and-Khimraj
 
-- `index.html` – Home page with hero, highlights, opening hours, customer reviews and newsletter signup
-- `menu.html` – Filterable and searchable menu with dietary options, favourites, product details and order cart
-- `booking.html` – Table booking form with live validation, guest stepper and saved bookings
-- `about.html` – Story of the café, values, timeline, FAQ and contact details
+Individual roles
+Member	Student ID	Role
+Sushanta KC	B01080571	Home and Menu pages (HTML); most of the JavaScript (main.js, menu.js, data.js, home.js); about half of the CSS; accessibility features; selecting and adding images; debugging and testing; GitHub management; report sections; final packaging and submission
+Khimraj Giri	B01071977	About page; Booking page (with help from Sushanta); the other half of the CSS; reviewing and fixing errors; helping find images
+Hemraj Basnet	[ID]	Did not contribute to the project (see peer assessment forms)
+Pages
+File	Description
+index.html	Home page: hero, featured items carousel, daily special, reviews slider, newsletter sign-up
+menu.html	Menu: category filters, search, sort, dietary filters, favourites, item pop-up and order cart
+booking.html	Book a Table: web form with client-side validation, drafts and saved bookings
+about.html	About and contact: story, opening hours and contact details
+Project structure
+index.html, menu.html, booking.html, about.html
+css/styles.css        shared stylesheet (light and dark themes, responsive layout)
+js/jquery.min.js      jQuery library
+js/data.js            menu items and daily specials
+js/main.js            shared features: theme, navigation, toasts, order cart
+js/home.js            home page behaviour
+js/menu.js            menu filtering, favourites and item pop-up
+js/booking.js         booking form validation, drafts and saved bookings
+img/                  all images and the logo / favicon
+Coursework requirements covered
+Semantic HTML: header, nav, main, section, article, footer, labelled forms, skip links
+CSS: external stylesheet, Grid and Flexbox, custom properties, transitions and animations, responsive media queries, dark mode
+JavaScript and jQuery: dynamic event handling, animations and interactive reveals
+Form validation: booking form with real-time validation and error messages
+Client-side storage: localStorage (cart, favourites, orders, bookings, theme) and sessionStorage (booking drafts)
+Accessibility: ARIA attributes, keyboard focus management, visible focus styles, reduced-motion support
+How to run
 
-## Technical requirements covered
+Unzip the project and open index.html in a modern browser. No server or installation is needed. All images are stored locally in img/.
 
-| Requirement | Where |
-|---|---|
-| Semantic HTML | Landmarks (`header`, `nav`, `main`, `section`, `article`, `address`, `footer`), tables with captions, form labels |
-| CSS Flexbox / Grid, transitions | `css/styles.css` – layout grids, hero animation, hover effects, scroll reveal |
-| JavaScript & jQuery | `js/*.js`, jQuery 3 bundled in `js/jquery.min.js` |
-| Dynamic event handling | Delegated events for menu cards, cart, filters, search, theme toggle |
-| Form validation | `js/booking.js` – field rules, ARIA error messages, focus management |
-| Client-side storage | localStorage (theme, favourites, cart, bookings), sessionStorage (form draft) |
+Image credits
 
-## Accessibility
-
-Skip link, visible focus styles, ARIA live regions, `aria-pressed` / `aria-expanded` states, colour tokens with dark mode support, `prefers-reduced-motion`, and a responsive layout.
-
-## How to run
-
-Open `index.html` in any modern browser. No build step or internet connection is required for the core site.
-
-## Git repository
-
-> Add your shared repository link here: https://github.com/kcsushant2063-sys/Client-SIde-Project-By-Sushant-and-Khimraj
-
-## References
-
-- jQuery 3 – https://jquery.com (MIT licence)
-- MDN Web Docs – HTML, CSS, Web Storage API and form validation guides
-- WCAG 2.1 guidelines – https://www.w3.org/TR/WCAG21/
+Product photos are free-to-use stock images. The Pashupatinath Temple photo is from Wikimedia Commons (CC BY-SA 4.0).
