@@ -1,4 +1,4 @@
-Yomari Café – Website
+\Yomari Café – Website
 
 Module: COM109 Client Side Development – Coursework Two
 Group: Group D
@@ -13,8 +13,13 @@ GitHub: https://github.com/kcsushant2063-sys/Client-SIde-Project-By-Sushant-and-
 
 Individual roles
 Member	Student ID	Role
-Sushanta KC	B01080571	Home and Menu pages (HTML); most of the JavaScript (main.js, menu.js, data.js, home.js); about half of the CSS; accessibility features; selecting and adding images; debugging and testing; GitHub management; report sections; final packaging and submission
-Khimraj Giri	B01071977	About page; Booking page (with help from Sushanta); the other half of the CSS; reviewing and fixing errors; helping find images
+Sushanta KC	B01080571	
+Home and Menu pages (HTML);
+ most of the JavaScript (main.js, menu.js, data.js, home.js); about half of the CSS; accessibility features; selecting and adding images; debugging and testing; GitHub management; report sections; final packaging and submission
+Khimraj Giri	B01071977	
+About page;
+ Booking page (with help from Sushanta); the other half of the CSS; reviewing and fixing errors; helping find images
+ 
 Hemraj Basnet	Not Available	Did not contribute to the project (see peer assessment forms)
 Pages
 File	Description
