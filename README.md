@@ -1,4 +1,4 @@
-\Yomari Café – Website
+Yomari Café – Website
 
 Module: COM109 Client Side Development – Coursework Two
 Group: Group D
