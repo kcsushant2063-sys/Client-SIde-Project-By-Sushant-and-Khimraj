@@ -9,7 +9,7 @@ Yomari is a fictional neighbourhood café in London serving coffee, tea, bakes a
 
 Shared Git repository
 
-GitHub: [PASTE YOUR REPOSITORY LINK HERE]
+GitHub: https://github.com/kcsushant2063-sys/Client-SIde-Project-By-Sushant-and-Khimraj/blob/SushantaKC_Part/README.md
 
 Individual roles
 Member	Student ID	Role
